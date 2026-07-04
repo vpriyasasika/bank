@@ -9,6 +9,9 @@ public class Account {
 
     public Account() {
     }
+    public  void displayAccount(){
+        System.out.println("Account Details");
+    }
 
     public Account(long accountNumber, String accountType, double balance, Customer customer) {
         this.accountNumber = accountNumber;
